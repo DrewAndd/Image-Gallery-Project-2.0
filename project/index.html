@@ -19,14 +19,15 @@
             background-color: #530930;
             border: 10px solid rgb(251, 173, 195);
             border-radius: 50px;
+            filter: drop-shadow(0px 0px 10px rgb(255, 117, 167));
         }
         figure {
             width: 300px;
-            padding: 10px;
+            padding: 0px;
             border: 10px solid rgb(251, 173, 195);
             margin-top: 0;
-            margin-left: 20px;
-            margin-right: 15px;
+            margin-left: 33px;
+            margin-right: 20px;
             float: left;
             background-color: #530930;
             text-align: center;
@@ -36,12 +37,12 @@
             background-color: rgb(251, 173, 195);
             color: #280015;
             padding: 8px 12px;
-            border-radius: 10px; 
             text-align: left;
         }
         figure img {
             width: 100%;
-            height: 100%
+            height: 100%;
+            vertical-align: middle;
         }
         footer {
             font-size: 75%;
@@ -50,6 +51,40 @@
         a {
             color: #000428;
         }
+
+        .icon {
+            filter: drop-shadow(0px 0px 20px rgb(255, 117, 167));
+        }
+        .spawn {
+            animation: slideAndFade 5s ease-in-out;
+            filter: drop-shadow(0px 0px 10px rgb(255, 117, 167));
+        }
+        @keyframes slideAndFade {
+            0% {
+                transform: translateY(1000px);
+                opacity: 0;
+            }
+            100% {
+                transform: translateY(0px);
+                opacity: 1;
+            }
+        }
+        .spawn:nth-child(1) { animation: slideAndFade .5s ease-in-out; }
+        .spawn:nth-child(2) { animation: slideAndFade .75s ease-in-out; }
+        .spawn:nth-child(3) { animation: slideAndFade 1s ease-in-out; }
+        .spawn:nth-child(4) { animation: slideAndFade 1.25s ease-in-out; }
+        .spawn:nth-child(5) { animation: slideAndFade 1.5s ease-in-out; }
+        .spawn:nth-child(6) { animation: slideAndFade 1.75s ease-in-out; }
+        .spawn:nth-child(7) { animation: slideAndFade 2s ease-in-out; }
+        .spawn:nth-child(8) { animation: slideAndFade 2.25s ease-in-out; }
+        .spawn:nth-child(9) { animation: slideAndFade 2.75s ease-in-out; }
+        .spawn:nth-child(10) { animation: slideAndFade 3s ease-in-out; }
+        .spawn:nth-child(11) { animation: slideAndFade 3.25s ease-in-out; }
+        .spawn:nth-child(12) { animation: slideAndFade 3.5s ease-in-out; }
+        .spawn:nth-child(13) { animation: slideAndFade 3.75s ease-in-out; }
+        .spawn:nth-child(14) { animation: slideAndFade 4s ease-in-out; }
+        .spawn:nth-child(15) { animation: slideAndFade 4.25s ease-in-out; }
+        .spawn:nth-child(16) { animation: slideAndFade 4.5s ease-in-out; }
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,11 +96,12 @@
         <h1>The 100 Kanojo Image Gallery</h1>
     </header>
     <main>
-        <figure>
+        <figure class="spawn">
             <a href="images/rentarou.png">
                 <img 
                     src = "images/rentarousmall.png"
                     alt="Rentarou"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -74,11 +110,12 @@
             </figcaption>
         </figure>
         
-        <figure>
+        <figure class="spawn">
             <a href="images/hakari.png">
                 <img 
                     src = "images/hakarismall.png"
                     alt="Hakari"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -87,11 +124,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/karane.png">
                 <img 
                     src = "images/karanesmall.png"
                     alt="Karane"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -100,11 +138,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/shizuka.png">
                 <img 
                     src = "images/shizukasmall.png"
                     alt="Shizuka"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -112,12 +151,13 @@
                 , the cute shy bookworm, who speaks through books
             </figcaption>
         </figure>
-        
-        <figure>
+
+        <figure class="spawn">
             <a href="images/nano.png">
                 <img 
                     src = "images/nanonano.png"
                     alt="Nano"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -126,11 +166,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/kusuri.png">
                 <img 
                     src = "images/kusurismall.png"
                     alt="Kusuri"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -139,11 +180,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/hahari.png">
                 <img 
                     src = "images/haharismall.png"
                     alt="Hahari"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -152,11 +194,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/kurumi.png">
                 <img 
                     src = "images/kurumismall.png"
                     alt="Kurumi"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -165,11 +208,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/mei.png">
                 <img 
                     src = "images/meismall.png"
                     alt="Mei"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -178,11 +222,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/iku.png">
                 <img 
                     src = "images/ikusmall.png"
                     alt="Iku"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -191,11 +236,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/mimimi.png">
                 <img 
                     src = "images/mimimismall.png"
                     alt="Mimimi"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -204,11 +250,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/meme.png">
                 <img 
                     src = "images/memesmall.png"
                     alt="Meme"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -217,11 +264,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/chiyo.png">
                 <img 
                     src = "images/chiyosmall.png"
                     alt="Chiyo"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -230,11 +278,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/naddy.png">
                 <img 
                     src = "images/naddysmall.png"
                     alt="Naddy"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -243,11 +292,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/yamame.png">
                 <img 
                     src = "images/yamamesmall.png"
                     alt="Yamame"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -256,11 +306,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/momiji.png">
                 <img 
                     src = "images/momijismall.png"
                     alt="Momiji"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -269,11 +320,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/yaku.png">
                 <img 
                     src = "images/yakusmall.png"
                     alt="Yaku"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -282,11 +334,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/kishika.png">
                 <img 
                     src = "images/kishikasmall.png"
                     alt="Kishika"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -295,11 +348,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/unknown.png">
                 <img 
                     src = "images/unknown.png"
                     alt="Unknown"
+                    class="icon"
                 >
             </a>
             <figcaption>
@@ -307,11 +361,12 @@
             </figcaption>
         </figure>
 
-        <figure>
+        <figure class="spawn">
             <a href="images/unknown.png">
                 <img 
                     src = "images/unknown.png"
                     alt="Unknown"
+                    class="icon"
                 >
             </a>
             <figcaption>
